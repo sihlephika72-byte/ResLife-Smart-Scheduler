@@ -21,7 +21,7 @@ A two-stage Computer Science capstone project that transforms messy student resi
 
 ## UML Class Diagram
 
-![ResLife Smart Scheduler UML](docs/uml_class_diagram.svg)
+![ResLife Smart Scheduler UML](docs/UML.svg)
 
 ---
 
