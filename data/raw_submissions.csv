@@ -1,0 +1,16 @@
+timestamp,student_number,request_type,room_or_venue,detail_1,detail_2,detail_3
+2026-11-10 08:15:00, 4310921 , ticket , u1-204 , plumbing , YES , Burst pipe under sink flooding floor
+2026-11-10 08:22:10,4310921,TICKET,U1-204,PLUMBING,yes,Burst pipe under sink flooding floor
+2026-11-10 09:05:44,4401182,SWAP,U1-102,U1-305,true,Asthma triggers near ground floor dampness
+2026-11-10 09:30:00,4298765,event,TV_ROOM_A,ResLife Debate Night,45,mic;speaker;projector
+2026-11-10 10:12:05,4355120,TICKET,U1-999,ELECTRICAL,no,Desk lamp flickering
+2026-11-10 10:45:19,abc1234,SWAP,U1-210,U1-212,false,Want to room closer to study buddy
+2026-11-10 11:02:33,4412098,TICKET,U1-312,LOCK,1,Broken door lock cannot secure room
+2026-11-10 11:20:00,4387611,EVENT,STUDY_HALL,COS101 Study Jam,twenty,whiteboard;markers
+2026-11-10 12:00:00,4390012,UNKNOWN,U1-105,WIFI,no,Router keeps disconnecting
+2026-11-10 12:15:40,4377432,SWAP,U1-115,,false,Need a quieter floor
+2026-11-10 13:05:12,4405561,EVENT,COURTYARD,Braai & Chill,80,music_system;tables
+2026-11-10 13:40:00,4310921,SWAP,U1-204,U1-108,no,Moving closer to laundry room
+2026-11-10 14:10:25,4420019,TICKET,U1-208,ELECTRICAL,True,Exposed live wire near wall socket
+2026-11-10 14:55:00,4366789,EVENT,TV_ROOM_A,Movie Night,30,projector;extension_cord
+2026-11-10 15:10:11,4399887,TICKET,U1-401,PLUMBING,no

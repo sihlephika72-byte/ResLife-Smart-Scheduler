@@ -1,0 +1,24 @@
+=== RESLIFE PRIORITIZED SCHEDULE ===
+Total Active Requests: 7
+
+1. [REQ-004 | CRITICAL (100)] 2026-11-10 11:02:33 | Room/Venue: U1-312 | Student: 4412098 | TICKET (LOCK): Broken door lock cannot secure room
+   Protocol: Dispatch on-call maintenance immediately and notify Residence Manager.
+
+2. [REQ-007 | CRITICAL (100)] 2026-11-10 14:10:25 | Room/Venue: U1-208 | Student: 4420019 | TICKET (ELECTRICAL): Exposed live wire near wall socket
+   Protocol: Dispatch on-call maintenance immediately and notify Residence Manager.
+
+3. [REQ-002 | HIGH (80)] 2026-11-10 09:05:44 | Room/Venue: U1-102 | Student: 4401182 | SWAP -> U1-305 [MEDICAL]: Asthma triggers near ground floor dampness
+   Protocol: Verify medical certificate with ResLife Office and fast-track room reassignment.
+
+4. [REQ-005 | NORMAL (55)] 2026-11-10 13:05:12 | Room/Venue: COURTYARD | Student: 4405561 | EVENT: Braai & Chill (80 guests)
+   Protocol: Confirm venue availability, reserve [music_system, tables], and notify security.
+
+5. [REQ-003 | NORMAL (40)] 2026-11-10 09:30:00 | Room/Venue: TV_ROOM_A | Student: 4298765 | EVENT: ResLife Debate Night (45 guests)
+   Protocol: Confirm venue availability, reserve [mic, speaker, projector], and notify security.
+
+6. [REQ-008 | NORMAL (40)] 2026-11-10 14:55:00 | Room/Venue: TV_ROOM_A | Student: 4366789 | EVENT: Movie Night (30 guests)
+   Protocol: Confirm venue availability, reserve [projector, extension_cord], and notify security.
+
+7. [REQ-006 | LOW (25)] 2026-11-10 13:40:00 | Room/Venue: U1-204 | Student: 4310921 | SWAP -> U1-108: Moving closer to laundry room
+   Protocol: Queue for end-of-month house committee room allocation review.
+

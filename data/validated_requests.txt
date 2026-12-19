@@ -1,0 +1,8 @@
+REQ-001|2026-11-10 08:15:00|4310921|TICKET|U1-204|PLUMBING|true|Burst pipe under sink flooding floor
+REQ-002|2026-11-10 09:05:44|4401182|SWAP|U1-102|U1-305|true|Asthma triggers near ground floor dampness
+REQ-003|2026-11-10 09:30:00|4298765|EVENT|TV_ROOM_A|ResLife Debate Night|45|mic;speaker;projector
+REQ-004|2026-11-10 11:02:33|4412098|TICKET|U1-312|LOCK|true|Broken door lock cannot secure room
+REQ-005|2026-11-10 13:05:12|4405561|EVENT|COURTYARD|Braai & Chill|80|music_system;tables
+REQ-006|2026-11-10 13:40:00|4310921|SWAP|U1-204|U1-108|false|Moving closer to laundry room
+REQ-007|2026-11-10 14:10:25|4420019|TICKET|U1-208|ELECTRICAL|true|Exposed live wire near wall socket
+REQ-008|2026-11-10 14:55:00|4366789|EVENT|TV_ROOM_A|Movie Night|30|projector;extension_cord

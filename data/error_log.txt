@@ -1,0 +1,7 @@
+Line 3 | Duplicate TICKET request for student 4310921 | 2026-11-10 08:22:10,4310921,TICKET,U1-204,PLUMBING,yes,Burst pipe under sink flooding floor
+Line 6 | Invalid room or venue 'U1-999' | 2026-11-10 10:12:05,4355120,TICKET,U1-999,ELECTRICAL,no,Desk lamp flickering
+Line 7 | Invalid student number 'abc1234' | 2026-11-10 10:45:19,abc1234,SWAP,U1-210,U1-212,false,Want to room closer to study buddy
+Line 9 | Invalid expected attendance 'twenty' | 2026-11-10 11:20:00,4387611,EVENT,STUDY_HALL,COS101 Study Jam,twenty,whiteboard;markers
+Line 10 | Invalid request type 'UNKNOWN' | 2026-11-10 12:00:00,4390012,UNKNOWN,U1-105,WIFI,no,Router keeps disconnecting
+Line 11 | One or more required fields are empty | 2026-11-10 12:15:40,4377432,SWAP,U1-115,,false,Need a quieter floor
+Line 16 | Expected 7 columns, got 6 | 2026-11-10 15:10:11,4399887,TICKET,U1-401,PLUMBING,no
